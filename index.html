@@ -29,6 +29,10 @@
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -37,876 +41,921 @@
 
 <body class="index-page">
 
-<header id="header" class="header d-flex align-items-center fixed-top">
-  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
-<!-- buttons -->
-<div class="side-buttons">
-  <a href="https://example.com/graduation" target="_blank">
-    <i class="fa-solid fa-graduation-cap"></i>
-    <span>Alumni Application</span>
-  </a>
-  
-  <a href="https://example.com/form" target="_blank">
-    <i class="fa-regular fa-clipboard"></i>
-    <span>Student Survey</span>
-  </a>
-  
-  <a href="https://example.com/handshake" target="_blank">
-    <i class="fa-solid fa-handshake"></i>
-    <span>Graduate</span>
-  </a>
-</div>
+      <!-- buttons -->
+      <div class="side-buttons">
+        <a href="https://example.com/graduation" target="_blank">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>Alumni Application</span>
+        </a>
 
-<!-- navbar Font Awesome Icons CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+        <a href="https://example.com/form" target="_blank">
+          <i class="fa-regular fa-clipboard"></i>
+          <span>Student Survey</span>
+        </a>
 
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li> <a href="index.html" class="logo d-flex align-items-center">
-            <img src="./assets/img/the new.png" alt="the name of college" class="logo-img">
-          </a></li>
-        <li><a href="ourteam.html"> Team</a></li>
-        <li class="dropdown">
-          <a href="#"><span>Faculties</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-          <ul class="dropdown-scroll">
-            <li><a href="faculty1.html">Faculty of Pharmacy </a></li>
-            <li><a href="faculty2.html">Faculty of Dentistry </a></li>
-            <li><a href="faculty3.html">Faculty of Engineering</a></li>
-            <li><a href="faculty4.html">Faculty of Financial and Administrative Science </a></li>
-            <li><a href="faculty5.html">Faculty of Languages & Translation </a></li>
-            <li><a href="faculty6.html">Faculty of Legal Studies and International Transactions </a></li>
-            <li><a href="faculty7.html">Faculty of Tourism and Hotels Management </a></li>
-            <li><a href="faculty8.html">Faculty of Physical Therapy </a></li>
-            <li><a href="faculty9.html">Faculty of Mass Communication </a></li>
-            <li><a href="faculty10.html">Faculty of Applied Health Sciences Technology </a></li>
-            <li><a href="faculty11.html">Faculty of Arts and Design </a></li>
-            <li><a href="faculty12.html">Faculty of Computer Science & AI </a></li>
-          </ul>
-        </li>
-        <li><a href="alumni.html">Alumni</a></li>
-        <li><a href="student.html">Student</a></li>
-        <br>
-        <li><a href="staff.html">Staff</a></li>
-        <br>
-        <li><a href="career.html">Career</a></li>
-        <li><a href="library.html">Library</a></li>
-        <li class="dropdown">
-          <a href="#"><span> Admissions</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-          <ul>
-            <li><a href="#">Enrollment Process</a></li>
-            <li><a href="#">Requirements And Credentials</a></li>
-            <li><a href="#">Tuition Fees</a></li>
-            <li><a href="#">PUA Rules and Regulations</a></li>
-            <li><a href="#">Academic Calendar</a></li>
-          </ul>
-        </li>
-        <li><a href="arabic.html">العربية</a></li>
-        <li class="search-icon">
-          <a href="#">
-            <i class="bi bi-search"></i>
-          </a>
-        </li>
-      </ul>
-      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <a href="https://example.com/handshake" target="_blank">
+          <i class="fa-solid fa-handshake"></i>
+          <span>Graduate</span>
+        </a>
+      </div>
+
+      <!-- navbar Font Awesome Icons CDN -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li> <a href="index.html" class="logo d-flex align-items-center">
+              <img src="./assets/img/the new.png" alt="the name of college" class="logo-img">
+            </a></li>
+          <li><a href="ourteam.html"> Team</a></li>
+          <li class="dropdown">
+            <a href="#"><span>Faculties</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul class="dropdown-scroll">
+              <li><a href="faculty1.html">Faculty of Pharmacy </a></li>
+              <li><a href="faculty2.html">Faculty of Dentistry </a></li>
+              <li><a href="faculty3.html">Faculty of Engineering</a></li>
+              <li><a href="faculty4.html">Faculty of Financial and Administrative Science </a></li>
+              <li><a href="faculty5.html">Faculty of Languages & Translation </a></li>
+              <li><a href="faculty6.html">Faculty of Legal Studies and International Transactions </a></li>
+              <li><a href="faculty7.html">Faculty of Tourism and Hotels Management </a></li>
+              <li><a href="faculty8.html">Faculty of Physical Therapy </a></li>
+              <li><a href="faculty9.html">Faculty of Mass Communication </a></li>
+              <li><a href="faculty10.html">Faculty of Applied Health Sciences Technology </a></li>
+              <li><a href="faculty11.html">Faculty of Arts and Design </a></li>
+              <li><a href="faculty12.html">Faculty of Computer Science & AI </a></li>
+            </ul>
+          </li>
+          <li><a href="alumni.html">Alumni</a></li>
+          <li><a href="student.html">Student</a></li>
+          <br>
+          <li><a href="staff.html">Staff</a></li>
+          <br>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="library.html">Library</a></li>
+          <li class="dropdown">
+            <a href="#"><span> Admissions</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Enrollment Process</a></li>
+              <li><a href="#">Requirements And Credentials</a></li>
+              <li><a href="#">Tuition Fees</a></li>
+              <li><a href="#">PUA Rules and Regulations</a></li>
+              <li><a href="#">Academic Calendar</a></li>
+            </ul>
+          </li>
+          <li><a href="arabic.html">العربية</a></li>
+          <li class="search-icon">
+            <a href="#">
+              <i class="bi bi-search"></i>
+            </a>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
       <div id="search-box">
         <input type="text" placeholder="Search...">
         <button type="submit">Go</button>
       </div>
-</header>
+  </header>
 
-<main class="main">
-  
-<section id="hero" class="hero section dark-background">
-  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000" data-bs-wrap="true">
-    <div class="carousel-inner">
-      <!-- الصورة الأولى -->
-      <div class="carousel-item active">
-        <img src="./assets/img/h2.jpg" class="d-block w-100" alt="...">
-        <div class="carousel-caption d-flex flex-column align-items-center  p-1 rounded">
-          <div class="row">
-            <div class="col icon-box">
-              <a href="page1.html">
-                <i class="bi bi-house-door"></i>
-                <p>PUA Centers</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="page2.html">
-                <i class="bi bi-book"></i>
-                <p>Campus life</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="page3.html">
-                <i class="bi bi-telephone"></i>
-                <p>Students acientific community research</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-globe"></i>
-                <p>Internationalization</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-leaf"></i>
-                <p>Pharos sustainability</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-bar-chart"></i>
-                <p>University Ranking</p>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- الصورة الثانية -->
-      <div class="carousel-item">
-        <img src="./assets/img/header3.png" class="d-block w-100" alt="...">
-        <div class="carousel-caption d-flex flex-column align-items-center  p-2 rounded">
-          <div class="row">
-            <div class="col icon-box">
-              <a href="page1.html">
-                <i class="bi bi-house-door"></i>
-                <p>PUA Centers</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="page2.html">
-                <i class="bi bi-book"></i>
-                <p>Campus life</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="page3.html">
-                <i class="bi bi-telephone"></i>
-                <p>Students acientific community research</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-globe"></i>
-                <p>Internationalization</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-leaf"></i>
-                <p>Pharos sustainability</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-bar-chart"></i>
-                <p>University Ranking</p>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- الصورة الثالثة -->
-      <div class="carousel-item">
-        <img src="./assets/img/banner.jpg" class="d-block w-100" alt="...">
-        <div class="carousel-caption d-flex flex-column align-items-center  p-2 rounded">
-          <div class="row">
-            <div class="col icon-box">
-              <a href="page1.html">
-                <i class="bi bi-house-door"></i>
-                <p>PUA Centers</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="page2.html">
-                <i class="bi bi-book"></i>
-                <p>Campus life</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="page3.html">
-                <i class="bi bi-telephone"></i>
-                <p>Students acientific community research</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-globe"></i>
-                <p>Internationalization</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-leaf"></i>
-                <p>Pharos sustainability</p>
-              </a>
-            </div>
-            <div class="col icon-box">
-              <a href="#">
-                <i class="bi bi-bar-chart"></i>
-                <p>University Ranking</p>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+  <main class="main">
 
-<style>
-  .carousel-fade .carousel-item {
-    transition: opacity 1.5s ease-in-out;
-  }
-.icon-box {
-  text-align: center;
-  background-color: rgba(0,0,0,0.5);
-  padding: 10px; /* زيادة العرض والارتفاع الداخلي */
-  width: 180px; /* عرض ثابت */
-  height: 160px; /* ارتفاع ثابت */
-  margin-top: 90px; /* ينزل لتحت شوية */
-  margin-bottom: -30px; /* مسافة تحت البرواز */
-  display: inline-flex; /* علشان المحتوى يبقى في النص */
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-  .icon-box i {
-    font-size: 2rem;
-  }
-  .icon-box p {
-    margin-top: 5px;
-    font-size: 0.9rem;
-  }
-</style> 
-
-<!-- About Section -->
-<section id="about" class="about section">
-  <div class="container" data-aos="fade-up" data-aos-delay="100">
-    <div class="row mb-5 align-items-center">
-
-      <!-- العمود الأول (النص) -->
-      <div class="col-lg-12 pe-lg-5" data-aos="fade-right" data-aos-delay="200">
-        <h2 class="display-6 fw-bold mb-4">
-          WELCOME NOTE FROM <span>THE PRESIDENT OF PHAROS UNIVERSITY</span>
-        </h2>
-        <p class="lead mb-4">
-          I take pride in being the President of
-          <a href="pharos-university.html" class="highlight-link">
-            Pharos University PUA
-          </a>, this ancient university founded in 2006 as Alexandria’s first private university.
-          Working for PUA is like no other, as it offers constructive cooperation in a family atmosphere with a distinguished
-          group of professors, administratives, and students.
-          I work diligently to serve everyone within this giant educational institution that offers a distinguished and
-          diverse educational service.
-          PUA also seeks to realize the UN
-          <a href="sustainable-development-goals.html" class="highlight-link">
-            Sustainable Development Goals
-          </a>, and Egypt 2030 Strategy.
-          <a href="read-more.html" class="highlight-link">
-            Read more
-          </a>
-        </p>
-      </div>
-
-    </div> 
-  </div>
-</section>
-
-<h2 class="display-6 fw-bold mb-4" style="text-align: center;">PUA <span>News</span></h2>
-
-  <div id="cardsCarousel" class="carousel slide container" data-bs-ride="carousel">
-
-  <div class="carousel-indicators" style="bottom: -42px;">
-    <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-    <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
-    <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
-    <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
-    <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
-  </div>
-
-  <!-- Carousel Inner -->
-  <div class="carousel-inner">
-
-    <!-- Slide 1 -->
-    <div class="carousel-item active">
-      <div class="row mission-vision-row g-4">
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-mortarboard-fill"></i></div>
-            <img src="./assets/img/person/rank.jpg" alt="rank" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">November 26, 2024</p>
-            <p style="text-align:center;">Pharos University has ranked in (300-350) universities.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-file-earmark-text"></i></div>
-            <img src="./assets/img/person/1-5.png" alt="agreement" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 15, 2025</p>
-            <p style="text-align:center;">Partnership Agreement with Instituto Cervantes.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-star"></i></div>
-            <img src="./assets/img/person/New-Project-13.png" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 15, 2025</p>
-            <p style="text-align:center;">An invitation to Register for “Be Ready” Initiative for Future Skills.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 2 -->
-    <div class="carousel-item">
-      <div class="row mission-vision-row g-4">
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-person-workspace"></i></div>
-            <img src="./assets/img/person/New-Project-2-2 copy.png" alt="vacancies" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 15, 2025</p>
-            <p style="text-align:center;">Academic Staff Vacancies: Faculty of Mass Communication.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-book"></i></div>
-            <img src="./assets/img/person/Internship-Poster-2.png" alt="internship" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 13, 2025</p>
-            <p style="text-align:center;">English Language Centre's internship.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-megaphone-fill"></i></div>
-            <img src="./assets/img/person/announcement.png" alt="announcement" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 10, 2025</p>
-            <p style="text-align:center;">Academic Jobs Announcement for the year 2025-2026.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 3 -->
-    <div class="carousel-item">
-      <div class="row mission-vision-row g-4">
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-people-fill"></i></div>
-            <img src="./assets/img/person/Historic-Agreement-Egypts-First-Dual-Bachelors-Degree-in-Chinese-Language8.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 22, 2025</p>
-            <p style="text-align:center;">Historic Agreement: Egypt's First Dual Bachelor's Degree in Chinese Language.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-capsule"></i></div>
-            <img src="./assets/img/person/english.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 22, 2025</p>
-            <p style="text-align:center;">Announcement of Academic Positions at the Faculty of Pharmacy.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-chat-dots"></i></div>
-            <img src="./assets/img/person/3-20.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 12, 2025</p>
-            <p style="text-align:center;">Communication Skills within an Academic Setting.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 4 -->
-    <div class="carousel-item">
-      <div class="row mission-vision-row g-4">
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-person-square"></i></div>
-            <img src="./assets/img/person/1-24.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 12, 2025</p>
-            <p style="text-align:center;">Enhancing Academic Partnership with TU Dublin.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-megaphone"></i></div>
-            <img src="./assets/img/person/360_F_330150256_7hOerJ1QMSsh8vglCQJ7ZWwlhVPPh4Je.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 3, 2025</p>
-            <p style="text-align:center;">Chinese Language Course Registration July 2025.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-person-lines-fill"></i></div>
-            <img src="./assets/img/person/3-11.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 2, 2025</p>
-            <p style="text-align:center;">Strengthening Academic Cooperation with Italy.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 5 -->
-    <div class="carousel-item">
-      <div class="row mission-vision-row g-4">
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-heart"></i></div>
-            <img src="./assets/img/person/1-13.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 2, 2025</p>
-            <p style="text-align:center;">Inter-professional Collaboration in Healthcare.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-person-plus"></i></div>
-            <img src="./assets/img/person/3-5.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 1, 2025</p>
-            <p style="text-align:center;">PUA hosts Sheikh Dr. Khalid bin Mohamed Al Khalifa.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-journal-richtext"></i></div>
-            <img src="./assets/img/person/A-Masters-Thesis-Defense-2.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 25, 2025</p>
-            <p style="text-align:center;">A Master's Thesis Defense.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 6 -->
-    <div class="carousel-item">
-      <div class="row mission-vision-row g-4">
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-person-badge"></i></div>
-            <img src="./assets/img/person/IMG-20250520-WA0030.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 25, 2025</p>
-            <p style="text-align:center;">A Cooperation Protocol with Moharam Industrial Printing Company.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-award"></i></div>
-            <img src="./assets/img/person/WhatsApp-Image-2025-05-18-at-9.31.29-AM.jpeg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 22, 2025</p>
-            <p style="text-align:center;">Petrochemical Engineering Students Achieve Scientific Breakthrough ICEE-13.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-laptop"></i></div>
-            <img src="./assets/img/person/1-24-2.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 22, 2025</p>
-            <p style="text-align:center;">Meetings to Activate Special Needs Center's Role.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 7 -->
-    <div class="carousel-item">
-      <div class="row mission-vision-row g-4">
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-heart-pulse"></i></div>
-            <img src="./assets/img/person/Applied-Health-Sciences-Job-Fair4.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 22, 2025</p>
-            <p style="text-align:center;">Applied Health Sciences' Job Fair.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-globe"></i></div>
-            <img src="./assets/img/person/ICMISI-2025-1.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 15, 2025</p>
-            <p style="text-align:center;">ICMISI 2025.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="value-card h-100">
-            <div class="card-icon"><i class="bi bi-stars"></i></div>
-            <img src="./assets/img/person/3-10.jpg" alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
-            <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 5, 2025</p>
-            <p style="text-align:center;">Launching "Jusoor" Initiative with AUC.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Change indicators color -->
-<style>
-.carousel-indicators [data-bs-target] {
-  background-color: rgb(13, 93, 35);
-}
-</style>
-</div> 
-</div> 
-<!-- /About Section -->
-
-
-<!-- Featured Programs Section -->
-<section id="featured-programs" class="featured-programs section">
-
-  <!-- Section Title -->
-  <div class="container section-title" data-aos="fade-up">
-    <h2>About PUA</h2>
-  </div>
-
-<div class="container" data-aos="fade-up" data-aos-delay="100">
-<div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-<!-- Programs Container -->
-<div class="row g-4 isotope-container">
-
- <div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="100">
-          <div class="program-item">
-            <div class="row g-0">
-              <div class="col-md-4">
-                <div class="program-image-wrapper">
-                  <img src="./assets/img/cards/1.jpg" class="img-fluid" alt="Program">
+    <section id="hero" class="hero section dark-background">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000"
+        data-bs-wrap="true">
+        <div class="carousel-inner">
+          <!-- الصورة الأولى -->
+          <div class="carousel-item active">
+            <img src="./assets/img/h2.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-flex flex-column align-items-center  p-1 rounded">
+              <div class="row">
+                <div class="col icon-box">
+                  <a href="page1.html">
+                    <i class="bi bi-house-door"></i>
+                    <p>PUA Centers</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="page2.html">
+                    <i class="bi bi-book"></i>
+                    <p>Campus life</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="page3.html">
+                    <i class="bi bi-telephone"></i>
+                    <p>Students acientific community research</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-globe"></i>
+                    <p>Internationalization</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-leaf"></i>
+                    <p>Pharos sustainability</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-bar-chart"></i>
+                    <p>University Ranking</p>
+                  </a>
                 </div>
               </div>
-              <div class="col-md-8">
-                <div class="program-content">
-                  <h3>Branding Guidelines</h3>
-                  <div class="program-highlights">
+            </div>
+          </div>
+          <!-- الصورة الثانية -->
+          <div class="carousel-item">
+            <img src="./assets/img/header3.png" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-flex flex-column align-items-center  p-2 rounded">
+              <div class="row">
+                <div class="col icon-box">
+                  <a href="page1.html">
+                    <i class="bi bi-house-door"></i>
+                    <p>PUA Centers</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="page2.html">
+                    <i class="bi bi-book"></i>
+                    <p>Campus life</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="page3.html">
+                    <i class="bi bi-telephone"></i>
+                    <p>Students acientific community research</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-globe"></i>
+                    <p>Internationalization</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-leaf"></i>
+                    <p>Pharos sustainability</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-bar-chart"></i>
+                    <p>University Ranking</p>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- الصورة الثالثة -->
+          <div class="carousel-item">
+            <img src="./assets/img/banner.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-flex flex-column align-items-center  p-2 rounded">
+              <div class="row">
+                <div class="col icon-box">
+                  <a href="page1.html">
+                    <i class="bi bi-house-door"></i>
+                    <p>PUA Centers</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="page2.html">
+                    <i class="bi bi-book"></i>
+                    <p>Campus life</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="page3.html">
+                    <i class="bi bi-telephone"></i>
+                    <p>Students acientific community research</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-globe"></i>
+                    <p>Internationalization</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-leaf"></i>
+                    <p>Pharos sustainability</p>
+                  </a>
+                </div>
+                <div class="col icon-box">
+                  <a href="#">
+                    <i class="bi bi-bar-chart"></i>
+                    <p>University Ranking</p>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .carousel-fade .carousel-item {
+        transition: opacity 1.5s ease-in-out;
+      }
+
+      .icon-box {
+        text-align: center;
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 10px;
+        /* زيادة العرض والارتفاع الداخلي */
+        width: 180px;
+        /* عرض ثابت */
+        height: 160px;
+        /* ارتفاع ثابت */
+        margin-top: 90px;
+        /* ينزل لتحت شوية */
+        margin-bottom: -30px;
+        /* مسافة تحت البرواز */
+        display: inline-flex;
+        /* علشان المحتوى يبقى في النص */
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .icon-box i {
+        font-size: 2rem;
+      }
+
+      .icon-box p {
+        margin-top: 5px;
+        font-size: 0.9rem;
+      }
+    </style>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row mb-5 align-items-center">
+
+          <!-- العمود الأول (النص) -->
+          <div class="col-lg-12 pe-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <h2 class="display-6 fw-bold mb-4">
+              WELCOME NOTE FROM <span>THE PRESIDENT OF PHAROS UNIVERSITY</span>
+            </h2>
+            <p class="lead mb-4">
+              I take pride in being the President of
+              <a href="pharos-university.html" class="highlight-link">
+                Pharos University PUA
+              </a>, this ancient university founded in 2006 as Alexandria’s first private university.
+              Working for PUA is like no other, as it offers constructive cooperation in a family atmosphere with a
+              distinguished
+              group of professors, administratives, and students.
+              I work diligently to serve everyone within this giant educational institution that offers a distinguished
+              and
+              diverse educational service.
+              PUA also seeks to realize the UN
+              <a href="sustainable-development-goals.html" class="highlight-link">
+                Sustainable Development Goals
+              </a>, and Egypt 2030 Strategy.
+              <a href="read-more.html" class="highlight-link">
+                Read more
+              </a>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <h2 class="display-6 fw-bold mb-4" style="text-align: center;">PUA <span>News</span></h2>
+
+    <div id="cardsCarousel" class="carousel slide container" data-bs-ride="carousel">
+
+      <div class="carousel-indicators" style="bottom: -42px;">
+        <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="0" class="active"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+        <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+      </div>
+
+      <!-- Carousel Inner -->
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row mission-vision-row g-4">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-mortarboard-fill"></i></div>
+                <img src="./assets/img/person/rank.jpg" alt="rank"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">November 26, 2024</p>
+                <p style="text-align:center;">Pharos University has ranked in (300-350) universities.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-file-earmark-text"></i></div>
+                <img src="./assets/img/person/1-5.png" alt="agreement"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 15, 2025</p>
+                <p style="text-align:center;">Partnership Agreement with Instituto Cervantes.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-star"></i></div>
+                <img src="./assets/img/person/New-Project-13.png" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 15, 2025</p>
+                <p style="text-align:center;">An invitation to Register for “Be Ready” Initiative for Future Skills.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row mission-vision-row g-4">
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-person-workspace"></i></div>
+                <img src="./assets/img/person/New-Project-2-2 copy.png" alt="vacancies"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 15, 2025</p>
+                <p style="text-align:center;">Academic Staff Vacancies: Faculty of Mass Communication.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-book"></i></div>
+                <img src="./assets/img/person/Internship-Poster-2.png" alt="internship"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 13, 2025</p>
+                <p style="text-align:center;">English Language Centre's internship.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-megaphone-fill"></i></div>
+                <img src="./assets/img/person/announcement.png" alt="announcement"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">July 10, 2025</p>
+                <p style="text-align:center;">Academic Jobs Announcement for the year 2025-2026.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="row mission-vision-row g-4">
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-people-fill"></i></div>
+                <img
+                  src="./assets/img/person/Historic-Agreement-Egypts-First-Dual-Bachelors-Degree-in-Chinese-Language8.jpg"
+                  alt="be-ready" style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 22, 2025</p>
+                <p style="text-align:center;">Historic Agreement: Egypt's First Dual Bachelor's Degree in Chinese
+                  Language.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-capsule"></i></div>
+                <img src="./assets/img/person/english.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 22, 2025</p>
+                <p style="text-align:center;">Announcement of Academic Positions at the Faculty of Pharmacy.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-chat-dots"></i></div>
+                <img src="./assets/img/person/3-20.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 12, 2025</p>
+                <p style="text-align:center;">Communication Skills within an Academic Setting.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item">
+          <div class="row mission-vision-row g-4">
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-person-square"></i></div>
+                <img src="./assets/img/person/1-24.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 12, 2025</p>
+                <p style="text-align:center;">Enhancing Academic Partnership with TU Dublin.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-megaphone"></i></div>
+                <img src="./assets/img/person/360_F_330150256_7hOerJ1QMSsh8vglCQJ7ZWwlhVPPh4Je.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 3, 2025</p>
+                <p style="text-align:center;">Chinese Language Course Registration July 2025.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-person-lines-fill"></i></div>
+                <img src="./assets/img/person/3-11.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 2, 2025</p>
+                <p style="text-align:center;">Strengthening Academic Cooperation with Italy.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="carousel-item">
+          <div class="row mission-vision-row g-4">
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-heart"></i></div>
+                <img src="./assets/img/person/1-13.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 2, 2025</p>
+                <p style="text-align:center;">Inter-professional Collaboration in Healthcare.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-person-plus"></i></div>
+                <img src="./assets/img/person/3-5.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">June 1, 2025</p>
+                <p style="text-align:center;">PUA hosts Sheikh Dr. Khalid bin Mohamed Al Khalifa.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-journal-richtext"></i></div>
+                <img src="./assets/img/person/A-Masters-Thesis-Defense-2.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 25, 2025</p>
+                <p style="text-align:center;">A Master's Thesis Defense.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="carousel-item">
+          <div class="row mission-vision-row g-4">
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-person-badge"></i></div>
+                <img src="./assets/img/person/IMG-20250520-WA0030.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 25, 2025</p>
+                <p style="text-align:center;">A Cooperation Protocol with Moharam Industrial Printing Company.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-award"></i></div>
+                <img src="./assets/img/person/WhatsApp-Image-2025-05-18-at-9.31.29-AM.jpeg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 22, 2025</p>
+                <p style="text-align:center;">Petrochemical Engineering Students Achieve Scientific Breakthrough
+                  ICEE-13.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-laptop"></i></div>
+                <img src="./assets/img/person/1-24-2.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 22, 2025</p>
+                <p style="text-align:center;">Meetings to Activate Special Needs Center's Role.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 7 -->
+        <div class="carousel-item">
+          <div class="row mission-vision-row g-4">
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-heart-pulse"></i></div>
+                <img src="./assets/img/person/Applied-Health-Sciences-Job-Fair4.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 22, 2025</p>
+                <p style="text-align:center;">Applied Health Sciences' Job Fair.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-globe"></i></div>
+                <img src="./assets/img/person/ICMISI-2025-1.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 15, 2025</p>
+                <p style="text-align:center;">ICMISI 2025.</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="value-card h-100">
+                <div class="card-icon"><i class="bi bi-stars"></i></div>
+                <img src="./assets/img/person/3-10.jpg" alt="be-ready"
+                  style="display:block; margin:0 auto 15px; max-width:80%; border-radius:8px;">
+                <p style="font-size:14px; color:darkgreen; margin-bottom:10px; text-align:center;">May 5, 2025</p>
+                <p style="text-align:center;">Launching "Jusoor" Initiative with AUC.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Change indicators color -->
+        <style>
+          .carousel-indicators [data-bs-target] {
+            background-color: rgb(13, 93, 35);
+          }
+        </style>
+      </div>
+    </div>
+    <!-- /About Section -->
+
+
+    <!-- Featured Programs Section -->
+    <section id="featured-programs" class="featured-programs section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About PUA</h2>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <!-- Programs Container -->
+          <div class="row g-4 isotope-container">
+
+            <div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="100">
+              <div class="program-item">
+                <div class="row g-0">
+                  <div class="col-md-4">
+                    <div class="program-image-wrapper">
+                      <img src="./assets/img/cards/1.jpg" class="img-fluid" alt="Program">
+                    </div>
                   </div>
-                  <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
+                  <div class="col-md-8">
+                    <div class="program-content">
+                      <h3>Branding Guidelines</h3>
+                      <div class="program-highlights">
+                      </div>
+                      <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
                 </div>
               </div>
+            </div><!-- End Program Item -->
+
+            <div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="200">
+              <div class="program-item">
+                <div class="row g-0">
+                  <div class="col-md-4">
+                    <div class="program-image-wrapper">
+                      <img src="./assets/img/cards/2.jpg" class="img-fluid" alt="Program">
+                    </div>
+                  </div>
+                  <div class="col-md-8">
+                    <div class="program-content">
+                      <h3>Systems and Programs</h3>
+                      <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Program Item -->
+
+            <div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="300">
+              <div class="program-item">
+                <div class="row g-0">
+                  <div class="col-md-4">
+                    <div class="program-image-wrapper">
+                      <img src="./assets/img/cards/3.jpg" class="img-fluid" alt="Program">
+                    </div>
+                  </div>
+                  <div class="col-md-8">
+                    <div class="program-content">
+                      <h3>Pharos University PUA Virtual Tour</h3>
+                      <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Program Item -->
+
+            <div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="100">
+              <div class="program-item">
+                <div class="row g-0">
+                  <div class="col-md-4">
+                    <div class="program-image-wrapper">
+                      <img src="./assets/img/cards/4.jpg" class="img-fluid" alt="Program">
+                    </div>
+                  </div>
+                  <div class="col-md-8">
+                    <div class="program-content">
+                      <h3> Admission</h3>
+                      <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Program Item -->
+    </section>
+    <!-- /Featured Programs Section -->
+
+    <!--Numbers Section -->
+    <section id="about" class="about section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <h2 class="display-6 fw-bold mb-4 text-center"><span>About students</span></h2>
+
+        <!-- الإحصائيات -->
+        <div class="row g-4 mb-4 justify-content-center text-center">
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="stat-box p-3 bg-light rounded shadow-sm">
+              <span class="stat-number fw-bold">
+                <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1"
+                  class="purecounter"></span>
+              </span>
+              <span class="stat-label d-block mt-2">Faculty in our college</span>
             </div>
           </div>
-</div><!-- End Program Item -->
 
- <div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="200">
-  <div class="program-item">
-    <div class="row g-0">
-      <div class="col-md-4">
-        <div class="program-image-wrapper">
-          <img src="./assets/img/cards/2.jpg" class="img-fluid" alt="Program">
-        </div>
-      </div>
-      <div class="col-md-8">
-        <div class="program-content">
-          <h3>Systems and Programs</h3>
-          <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</div><!-- End Program Item -->
-
-<div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="300">
-  <div class="program-item">
-    <div class="row g-0">
-      <div class="col-md-4">
-        <div class="program-image-wrapper">
-          <img src="./assets/img/cards/3.jpg" class="img-fluid" alt="Program">
-        </div>
-      </div>
-      <div class="col-md-8">
-        <div class="program-content">
-          <h3>Pharos University PUA Virtual Tour</h3>
-          <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</div><!-- End Program Item -->
-
-<div class="col-lg-6 isotope-item" data-aos="zoom-in" data-aos-delay="100">
-  <div class="program-item">
-    <div class="row g-0">
-      <div class="col-md-4">
-        <div class="program-image-wrapper">
-          <img src="./assets/img/cards/4.jpg" class="img-fluid" alt="Program">
-        </div>
-      </div>
-      <div class="col-md-8">
-        <div class="program-content">
-          <h3> Admission</h3>
-          <a href="#" class="program-btn"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</div><!-- End Program Item -->
-</section>
-<!-- /Featured Programs Section -->
-
-<!--Numbers Section --> 
-<section id="about" class="about section">
-  <div class="container" data-aos="fade-up" data-aos-delay="100">
-    <h2 class="display-6 fw-bold mb-4 text-center"><span>About students</span></h2>
-
-<!-- الإحصائيات -->
-    <div class="row g-4 mb-4 justify-content-center text-center">
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="stat-box p-3 bg-light rounded shadow-sm">
-          <span class="stat-number fw-bold">
-            <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
-          </span>
-          <span class="stat-label d-block mt-2">Faculty in our college</span>
-        </div>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="stat-box p-3 bg-light rounded shadow-sm">
-          <span class="stat-number fw-bold">
-            <span data-purecounter-start="0" data-purecounter-end="64" data-purecounter-duration="1" class="purecounter"></span>
-          </span>
-          <span class="stat-label d-block mt-2">All Programs in collage</span>
-        </div>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="stat-box p-3 bg-light rounded shadow-sm">
-          <span class="stat-number fw-bold">
-            <span data-purecounter-start="0" data-purecounter-end="533" data-purecounter-duration="1" class="purecounter"></span>
-          </span>
-          <span class="stat-label d-block mt-2">Academic Staff <br> (FTE)</span>
-        </div>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="stat-box p-3 bg-light rounded shadow-sm">
-          <span class="stat-number fw-bold">
-            <span data-purecounter-start="0" data-purecounter-end="297" data-purecounter-duration="1" class="purecounter"></span>
-          </span>
-          <span class="stat-label d-block mt-2">Assistant Staff<br> (2022-2023)</span>
-        </div>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="stat-box p-3 bg-light rounded shadow-sm">
-          <span class="stat-number fw-bold">
-            <span data-purecounter-start="0" data-purecounter-end="2531" data-purecounter-duration="1" class="purecounter"></span>
-          </span>
-          <span class="stat-label d-block mt-2">Graduates<br> (2021-2022)</span>
-        </div>
-      </div>
-
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="stat-box p-3 bg-light rounded shadow-sm">
-          <span class="stat-number fw-bold">
-            <span data-purecounter-start="0" data-purecounter-end="11582" data-purecounter-duration="1" class="purecounter"></span>
-          </span>
-          <span class="stat-label d-block mt-2">Students<br> (2022-2023)</span>
-        </div>
-      </div>
-    </div>
-    <!-- نهاية الإحصائيات -->
-
-    <!-- المحتوى الثاني -->
-    <div class="row">
-      <div class="col-lg-12" data-aos="fade-left" data-aos-delay="300">
-        <!-- محتوى العمود الثاني -->
-      </div>
-    </div>
-
-  </div>
-</section>
-<!--/Numbers Section --> 
-
-
-<!-- pua services section -->
-<div class="row mission-vision-row g-4 ">
-    <h2 class="display-6 fw-bold mb-4 text-center" data-aos="fade-up" data-aos-delay="50">
-         <span class="pua-text">PUA</span> <span class="services-text">Services</span></h2>
-         <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="value-card h-100">
-              <div class="card-icon">
-                <i class="bi bi-award"></i>
-              </div>
-              <h3> <a href="./CELTA.html">CELTA </a></h3>
-              <p>One of the most widely obtained qualifications awarded by cambridge English Language Assessment.</p>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="stat-box p-3 bg-light rounded shadow-sm">
+              <span class="stat-number fw-bold">
+                <span data-purecounter-start="0" data-purecounter-end="64" data-purecounter-duration="1"
+                  class="purecounter"></span>
+              </span>
+              <span class="stat-label d-block mt-2">All Programs in collage</span>
             </div>
-           </div>
-          <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
-            <div class="value-card h-100">
-              <div class="card-icon">
-                <i class="bi bi-journal-text"></i>
-              </div>
-              <h3><a href="./TAFL.html">TAFL courses</a></h3>
-              <p>TAFL Online courses to teach the Arabic language to non-native speakers from all over the world.</p>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="stat-box p-3 bg-light rounded shadow-sm">
+              <span class="stat-number fw-bold">
+                <span data-purecounter-start="0" data-purecounter-end="533" data-purecounter-duration="1"
+                  class="purecounter"></span>
+              </span>
+              <span class="stat-label d-block mt-2">Academic Staff <br> (FTE)</span>
             </div>
-           </div>
-          <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
-            <div class="value-card h-100">
-              <div class="card-icon">
-                <i class="bi bi-lightbulb"></i>
-              </div>
-              <h3><a href="./Entrepreneurship.html">Entrepreneurship Club </a></h3>
-              <p>The Entrepreneurship Club contribute to improve economic, environmental, and social development.</p>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="stat-box p-3 bg-light rounded shadow-sm">
+              <span class="stat-number fw-bold">
+                <span data-purecounter-start="0" data-purecounter-end="297" data-purecounter-duration="1"
+                  class="purecounter"></span>
+              </span>
+              <span class="stat-label d-block mt-2">Assistant Staff<br> (2022-2023)</span>
             </div>
-           </div>
-          <div class="col-md-2" data-aos="fade-up" data-aos-delay="300">
-            <div class="value-card h-100">
-              <div class="card-icon">
-                <i class="bi bi-chat"></i>
-              </div>
-              <h3>>Mobility Mentions</h3>
-              <p></p>
+          </div>
 
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="stat-box p-3 bg-light rounded shadow-sm">
+              <span class="stat-number fw-bold">
+                <span data-purecounter-start="0" data-purecounter-end="2531" data-purecounter-duration="1"
+                  class="purecounter"></span>
+              </span>
+              <span class="stat-label d-block mt-2">Graduates<br> (2021-2022)</span>
             </div>
+          </div>
 
-           </div>
-</div>
-<!-- </pua services section> -->
-
-<!-- the partners -->
- <div class="custom-gallery-2">
-  <div class="row1">
-    <p>Pharos University International Partners</p>
-  </div>
-
-  <!-- الصور -->
-  <div class="row2">
-    <!-- عمود 1 -->
-    <div class="column">
-      <a href="https://www.tudublin.ie/" target="_blank">
-        <img src="./assets/img/parteners/1.jpg" alt="Partner 1" width="250" height="200">
-      </a>
-    </div>
-
-    <!-- عمود 2 -->
-    <div class="column">
-      <a href="https://www.uma.es/" target="_blank">
-        <img src="./assets/img/parteners/2.jpg" alt="Partner 2" width="250" height="200">
-      </a>
-    </div>
-
-    <!-- عمود 3 -->
-    <div class="column">
-      <a href="https://www.hs-heilbronn.de/de" target="_blank">
-        <img src="./assets/img/parteners/3.jpg" alt="Partner 3"width="250" height="200">
-      </a>  
-    </div>
-
-    <!-- عمود 4 -->
-    <div class="column">
-      <a href="https://www.niagaracollege.ca/" target="_blank">
-        <img src="./assets/img/parteners/4.jpg" alt="Partner 4"width="250" height="200">
-      </a>
-    </div>
-
-    <!-- عمود 5 -->
-    <div class="column">
-      <a href="https://www.jamk.fi/fi" target="_blank">
-        <img src="./assets/img/parteners/5.jpg" alt="Partner 5"width="250" height="200">
-      </a>
-    </div>
-
-  </div>
-</div>
-<!-- /the partners -->
-
-</main>
-
-<!-- the footer -->
-<footer id="footer" class="footer position-relative dark-background">
-
-  <div class="container footer-top">
-    <div class="row gy-4">
-
-      <!-- العمود الأول: معلومات الجامعة -->
-      <div class="col-lg-4 col-md-6 footer-about">
-        <a href="index.html" class="logo d-flex align-items-center">
-          <span class="sitename">Pharos University</span>
-        </a>
-        <div class="footer-contact pt-3">
-          <p>Pharos University, Canal El Mahmoudia Street, beside Green Plaza Complex.</p>
-          <p class="mt-3"><strong>Phone:</strong> <span>+(203) 3877700</span></p>
-          <p><strong>Email:</strong> <span>info@pua.edu.eg</span></p>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="stat-box p-3 bg-light rounded shadow-sm">
+              <span class="stat-number fw-bold">
+                <span data-purecounter-start="0" data-purecounter-end="11582" data-purecounter-duration="1"
+                  class="purecounter"></span>
+              </span>
+              <span class="stat-label d-block mt-2">Students<br> (2022-2023)</span>
+            </div>
+          </div>
         </div>
-        <div class="social-links d-flex mt-4">
-          <a href=""><i class="bi bi-twitter-x"></i></a>
-          <a href=""><i class="bi bi-facebook"></i></a>
-          <a href=""><i class="bi bi-instagram"></i></a>
-          <a href=""><i class="bi bi-linkedin"></i></a>
+        <!-- نهاية الإحصائيات -->
+
+        <!-- المحتوى الثاني -->
+        <div class="row">
+          <div class="col-lg-12" data-aos="fade-left" data-aos-delay="300">
+            <!-- محتوى العمود الثاني -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!--/Numbers Section -->
+
+
+    <!-- pua services section -->
+    <div class="row mission-vision-row g-4 ">
+      <h2 class="display-6 fw-bold mb-4 text-center" data-aos="fade-up" data-aos-delay="50">
+        <span class="pua-text">PUA</span> <span class="services-text">Services</span>
+      </h2>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="value-card h-100">
+          <div class="card-icon">
+            <i class="bi bi-award"></i>
+          </div>
+          <h3> <a href="./CELTA.html">CELTA </a></h3>
+          <p>One of the most widely obtained qualifications awarded by cambridge English Language Assessment.</p>
         </div>
       </div>
-
-      <!-- العمود الثاني: Student Help -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h4>Student Help</h4>
-        <ul>
-          <li><a href="#">Academic Rules</a></li>
-          <li><a href="#">Campus Activities</a></li>
-          <li><a href="#">Campus Life</a></li>
-        </ul>
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="value-card h-100">
+          <div class="card-icon">
+            <i class="bi bi-journal-text"></i>
+          </div>
+          <h3><a href="./TAFL.html">TAFL courses</a></h3>
+          <p>TAFL Online courses to teach the Arabic language to non-native speakers from all over the world.</p>
+        </div>
       </div>
-
-      <!-- العمود الثالث: Resources -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h4>Resources</h4>
-        <ul>
-          <li><a href="#">Media Gallery</a></li>
-          <li><a href="#">Useful links</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Brochure</a></li>
-          <li><a href="#">Academic Calendar</a></li>
-        </ul>
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="value-card h-100">
+          <div class="card-icon">
+            <i class="bi bi-lightbulb"></i>
+          </div>
+          <h3><a href="./Entrepreneurship.html">Entrepreneurship Club </a></h3>
+          <p>The Entrepreneurship Club contribute to improve economic, environmental, and social development.</p>
+        </div>
       </div>
+      <div class="col-md-2" data-aos="fade-up" data-aos-delay="300">
+        <div class="value-card h-100">
+          <div class="card-icon">
+            <i class="bi bi-chat"></i>
+          </div>
+          <h3>>Mobility Mentions</h3>
+          <p></p>
 
-      <!-- العمود الرابع: الخريطة -->
-      <div class="col-lg-4 col-md-6 footer-map">
-        <h4>Find Us</h4>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3412.537002050589!2d29.957722409709685!3d31.205848574252546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f5c4a354dcec61%3A0x6aa3847bf78e707d!2sPharos%20University%20in%20Alexandria%20(PUA)!5e0!3m2!1sen!2seg!4v1755023536749!5m2!1sen!2seg"
-          width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
+        </div>
+
       </div>
     </div>
-  </div>
+    <!-- </pua services section> -->
 
-</footer>
+    <!-- the partners -->
+    <div class="custom-gallery-2">
+      <div class="row1">
+        <p>Pharos University International Partners</p>
+      </div>
 
-<!-- Footer -->
-<footer style=" padding: 20px 0; text-align: center; margin-top: 40px;">
-  <div class="container">
-    <p style="margin: 5px 0;">this website created by <strong>Nour Walid , Mariem Mohamed , Mariem Osama , Mariem wael</strong></p>
-    <p style="margin: 5px 0;">the mentor: <strong>eng yasser </strong></p>
-    <p style="margin: 5px 0;">the academy: <strong>Arabin Academy</strong></p>
-    <p style="margin-top: 15px; font-size: 14px; opacity: 0.8;">© 2025 جميع الحقوق محفوظة</p>
-  </div>
-</footer>
+      <!-- الصور -->
+      <div class="row2">
+        <!-- عمود 1 -->
+        <div class="column">
+          <a href="https://www.tudublin.ie/" target="_blank">
+            <img src="./assets/img/parteners/1.jpg" alt="Partner 1" width="250" height="200">
+          </a>
+        </div>
 
-<!-- Scroll Top -->
-<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+        <!-- عمود 2 -->
+        <div class="column">
+          <a href="https://www.uma.es/" target="_blank">
+            <img src="./assets/img/parteners/2.jpg" alt="Partner 2" width="250" height="200">
+          </a>
+        </div>
+
+        <!-- عمود 3 -->
+        <div class="column">
+          <a href="https://www.hs-heilbronn.de/de" target="_blank">
+            <img src="./assets/img/parteners/3.jpg" alt="Partner 3" width="250" height="200">
+          </a>
+        </div>
+
+        <!-- عمود 4 -->
+        <div class="column">
+          <a href="https://www.niagaracollege.ca/" target="_blank">
+            <img src="./assets/img/parteners/4.jpg" alt="Partner 4" width="250" height="200">
+          </a>
+        </div>
+
+        <!-- عمود 5 -->
+        <div class="column">
+          <a href="https://www.jamk.fi/fi" target="_blank">
+            <img src="./assets/img/parteners/5.jpg" alt="Partner 5" width="250" height="200">
+          </a>
+        </div>
+
+      </div>
+    </div>
+    <!-- /the partners -->
+
+  </main>
+
+  <!-- the footer -->
+  <footer id="footer" class="footer position-relative dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+
+        <!-- العمود الأول: معلومات الجامعة -->
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Pharos University</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Pharos University, Canal El Mahmoudia Street, beside Green Plaza Complex.</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+(203) 3877700</span></p>
+            <p><strong>Email:</strong> <span>info@pua.edu.eg</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- العمود الثاني: Student Help -->
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Student Help</h4>
+          <ul>
+            <li><a href="#">Academic Rules</a></li>
+            <li><a href="#">Campus Activities</a></li>
+            <li><a href="#">Campus Life</a></li>
+          </ul>
+        </div>
+
+        <!-- العمود الثالث: Resources -->
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Media Gallery</a></li>
+            <li><a href="#">Useful links</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Brochure</a></li>
+            <li><a href="#">Academic Calendar</a></li>
+          </ul>
+        </div>
+
+        <!-- العمود الرابع: الخريطة -->
+        <div class="col-lg-4 col-md-6 footer-map">
+          <h4>Find Us</h4>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3412.537002050589!2d29.957722409709685!3d31.205848574252546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f5c4a354dcec61%3A0x6aa3847bf78e707d!2sPharos%20University%20in%20Alexandria%20(PUA)!5e0!3m2!1sen!2seg!4v1755023536749!5m2!1sen!2seg"
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Footer -->
+  <footer style=" padding: 20px 0; text-align: center; margin-top: 40px;">
+    <div class="container">
+      <p style="margin: 5px 0;">this website created by <strong>Nour Walid , Mariem Mohamed , Mariem Osama , Mariem
+          wael</strong></p>
+      <p style="margin: 5px 0;">the mentor: <strong>eng yasser </strong></p>
+      <p style="margin: 5px 0;">the academy: <strong>Arabin Academy</strong></p>
+      <p style="margin-top: 15px; font-size: 14px; opacity: 0.8;">© 2025 جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
       class="bi bi-arrow-up-short"></i></a>
 
-<!-- Preloader -->
+  <!-- Preloader -->
   <div id="preloader"></div>
 
-<!-- Vendor JS Files -->
+  <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
@@ -917,38 +966,39 @@
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
 
-<!-- Main JS File -->
-<script src="assets/js/main.js"></script>
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
 
-<script>
-  document.querySelector('.search-icon a').addEventListener('click', function(e) {
-    e.preventDefault();
-    let box = document.getElementById('search-box');
-    box.style.display = (box.style.display === 'none' || box.style.display === '') ? 'block' : 'none';
-  });
-</script>
+  <script>
+    document.querySelector('.search-icon a').addEventListener('click', function (e) {
+      e.preventDefault();
+      let box = document.getElementById('search-box');
+      box.style.display = (box.style.display === 'none' || box.style.display === '') ? 'block' : 'none';
+    });
+  </script>
 
-<script>
-  window.addEventListener('scroll', function() {
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-      navbar.classList.add('scrolled');
-    } else {
-      navbar.classList.remove('scrolled');
-    }
-  });
-</script>
+  <script>
+    window.addEventListener('scroll', function () {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
 
-<script>
-  window.addEventListener("scroll", function() {
-    const nav = document.querySelector(".navmenu");
-    if (window.scrollY > 50) {
-      nav.classList.add("scrolled");
-    } else {
-      nav.classList.remove("scrolled");
-    }
-  });
-</script>
+  <script>
+    window.addEventListener("scroll", function () {
+      const nav = document.querySelector(".navmenu");
+      if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+    });
+  </script>
 
 </body>
+
 </html>

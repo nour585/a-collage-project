@@ -1,0 +1,84 @@
+/* ========== Reset بسيط ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+/* ========== Header ========== */
+header {
+  background-color: #1e3a8a; /* أزرق غامق */
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #facc15; /* أصفر */
+}
+
+/* ========== Footer ========== */
+footer {
+  background-color: #111827; /* أسود رمادي */
+  color: #ddd;
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* ========== Pages ========== */
+.page {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.page h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+  text-align: center;
+}
+
+.page h2 {
+  font-size: 22px;
+  margin: 15px 0 10px;
+  color: #2563eb;
+}
+
+.page p {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ========== Links خاصة بالصفحة ========== */
+.page a {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+.page a:hover {
+  color: #f59e0b;
+}
